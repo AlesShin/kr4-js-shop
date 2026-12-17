@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Каталог услуг DualStack: разработка сайтов, SEO, брендинг и комплексные пакеты. Поиск, фильтры, избранное.">
+<meta name="theme-color" content="#080a10" data-dark="#080a10" data-light="#f3f4f6">
+<title>Услуги — DualStack</title>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg?v=2">
+<link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/custom.css">
+<link rel="stylesheet" href="css/experience.css">
+<script src="js/theme.js">
+</script>
+<link rel="stylesheet" href="css/shop.css">
+<script defer src="js/load.js"></script>
+</head>
+<body id="top" data-page="catalog">
+<a class="visually-hidden-focusable skip-link" href="#main">Перейти к содержимому</a>
+<header class="site-header">
+<nav class="navbar navbar-expand-xl" aria-label="Основная навигация">
+<div class="container">
+<a class="navbar-brand brand" href="index.html">
+<span class="brand-mark">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/>
+</svg>
+</span>Dual<span>Stack</span>
+<span class="brand-caption">WEB STUDIO</span>
+</a>
+<div class="navbar-tools d-flex gap-2 ms-auto me-2 order-xl-3">
+<a class="header-cart" href="cart.html" aria-label="Корзина" title="Корзина">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h2l2.2 11h10.6l2-8H7"/><circle cx="10" cy="19" r="1"/><circle cx="17" cy="19" r="1"/></svg><span data-cart-count hidden>0</span></a><button type="button" class="btn header-tool" data-ui-toggle="modal" data-ui-target="#siteSearchModal" aria-label="Поиск по сайту" title="Поиск по сайту — Ctrl/Cmd + K">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+<circle cx="10.5" cy="10.5" r="6.5"/>
+<path d="m16 16 5 5"/>
+</svg>
+</button><button type="button" class="btn header-tool" data-theme-toggle aria-label="Включить белую тему" title="Чёрная и белая темы" aria-pressed="false">
+<svg class="icon theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+<circle cx="12" cy="12" r="4"/>
+<path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+</svg>
+<svg class="icon theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+<path d="M20 14a9 9 0 0 1-10-10 9 9 0 1 0 10 10Z"/>
+</svg>
+</button>
+<button class="navbar-toggler" type="button" data-ui-toggle="collapse" data-ui-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Открыть меню">
+<span class="navbar-toggler-icon">
+</span>
+</button>
+</div>
+<div class="collapse navbar-collapse order-xl-2" id="mainNavbar">
+<ul class="navbar-nav mx-auto gap-lg-3">
+<li class="nav-item">
+<a class="nav-link "  href="index.html">Главная</a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" aria-current=page href="catalog.html">Услуги</a>
+</li>
+<li class="nav-item">
+<a class="nav-link "  href="about.html">О компании</a>
+</li>
+<li class="nav-item">
+<a class="nav-link "  href="portfolio.html">Портфолио</a>
+</li>
+<li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+</ul>
+<div class="d-flex gap-2 py-3 py-lg-0 header-actions">
+
+
+<a href="order.html" class="btn btn-primary">Обсудить проект <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M5 12h14m-6-6 6 6-6 6"/>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<nav class="container breadcrumb-wrap" aria-label="Хлебные крошки">
+<ol class="breadcrumb mb-0">
+<li class="breadcrumb-item">
+<a href="index.html">Главная</a>
+</li>
+<li class="breadcrumb-item active" aria-current=page>Услуги</li>
+</ol>
+</nav>
+<section class="page-intro container">
+<div class="d-flex flex-wrap justify-content-between gap-3 align-items-end">
+<div>
+<p class="eyebrow">Каталог возможностей</p>
+<h1 class="display-3 fw-semibold">Идеям нужен <span class="gradient-text">масштаб.</span>
+</h1>
+<p class="lead text-body-secondary">Выберите точку старта. Остальное спроектируем вместе.</p>
+</div>
+<span class="catalog-counter">12 <small>услуг / 4 направления</small>
+</span>
+</div>
+</section>
+<section class="pb-5">
+<div class="container">
+<section class="advisor-entry" id="advisor" aria-labelledby="advisorEntryTitle">
+  <div>
+    <h2 class="h5 mb-1" id="advisorEntryTitle">Нужна помощь с выбором?</h2>
+    <p class="small text-body-secondary mb-0">Укажите задачу и бюджет. Подберём подходящие услуги из каталога.</p>
+  </div>
+  <button class="btn btn-outline-light" type="button" id="advisorTrigger" data-ui-toggle="modal" data-ui-target="#serviceAdvisor" aria-haspopup="dialog">Помощник выбора <span aria-hidden="true">↗</span></button>
+</section>
+<form id="filterForm" class="filter-panel mb-4" role="search">
+<div class="row g-3 align-items-end">
+<div class="col-12 col-md-6 col-lg-4">
+<label for="search" class="form-label small">Найти услугу</label>
+<div class="input-group">
+<span class="input-group-text">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<circle cx="10.5" cy="10.5" r="6.5"/>
+<path d="m16 16 5 5"/>
+</svg>
+</span>
+<input id="search" class="form-control" type="search" name="q" placeholder="Например, лендинг или SEO" maxlength="100">
+</div>
+</div>
+<div class="col-6 col-lg-3">
+<label for="category" class="form-label small">Направление</label>
+<select id="category" class="form-select" name="category">
+<option value="all">Все направления</option>
+<option value="акции">Акции</option>
+<option value="разработка">Разработка сайтов</option>
+<option value="seo">SEO продвижение</option>
+<option value="брендинг">Брендинг</option>
+</select>
+</div>
+<div class="col-6 col-lg-3">
+<label for="sort" class="form-label small">Порядок</label>
+<select id="sort" class="form-select" name="sort">
+<option value="default">Рекомендуемые</option>
+<option value="price-asc">Сначала дешевле</option>
+<option value="price-desc">Сначала дороже</option>
+<option value="name">По названию</option>
+</select>
+</div>
+<div class="col-12 col-lg-2">
+<button type="reset" class="btn btn-outline-light w-100">Сбросить</button>
+</div>
+</div>
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-3">
+<div class="form-check mb-0">
+<input class="form-check-input" type="checkbox" id="onlyFavorites">
+<label class="form-check-label small" for="onlyFavorites">Только избранное <span id="favoriteCount" class="badge text-bg-secondary">0</span>
+</label>
+</div>
+<p class="small text-body-secondary mb-0" id="resultsCount" role="status" aria-live="polite">Загружаем услуги…</p>
+</div>
+</form>
+<noscript><p class="alert alert-info">Включите JavaScript, чтобы открыть каталог.</p></noscript>
+<p id="practiceOutput" class="alert alert-info" hidden></p>
+<div class="row g-4" id="catalogGrid"></div>
+<div id="emptyState" class="empty-state text-center py-5" hidden>
+<span class="icon-box">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<circle cx="10.5" cy="10.5" r="6.5"/>
+<path d="m16 16 5 5"/>
+</svg>
+</span>
+<h2 class="h4 mt-3">Пока ничего не нашли</h2>
+<p class="text-body-secondary">Попробуйте другое название или сбросьте фильтры.</p>
+<button class="btn btn-primary" type="reset" form="filterForm">Сбросить фильтры</button>
+</div>
+
+</div>
+</section>
+<section class="section-pad section-tint">
+<div class="container">
+<div class="row align-items-center g-4">
+<div class="col-12 col-lg-6">
+<p class="eyebrow">Не нашли нужное?</p>
+<h2 class="h2">Нестандартная задача —<br>хорошее начало.</h2>
+<p class="text-body-secondary mb-0">Опишите свою идею. В заявке можно выбрать консультацию вместо конкретной услуги.</p>
+</div>
+<div class="col-12 col-lg-6 text-lg-end">
+<a class="btn btn-primary btn-lg" href="order.html">Подобрать решение <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M5 12h14m-6-6 6 6-6 6"/>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="row g-4 mb-5">
+<div class="col-12 col-lg-5">
+<a class="brand mb-3 d-inline-flex" href="index.html">
+<span class="brand-mark">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/>
+</svg>
+</span>Dual<span>Stack</span>
+</a>
+<p class="text-body-secondary footer-description">Дизайн, разработка и продвижение.<br>От первой идеи до работающего продукта.</p>
+
+</div>
+<div class="col-6 col-lg-3">
+<h2 class="h6 mb-3">Навигация</h2>
+<ul class="list-unstyled footer-links">
+<li>
+<a href="index.html">Главная</a>
+</li>
+<li>
+<a href="catalog.html">Услуги</a>
+</li>
+<li>
+<a href="about.html">О компании</a>
+</li>
+<li>
+<a href="portfolio.html">Портфолио</a>
+</li>
+<li><a href="contacts.html">Контакты</a></li>
+<li><a href="cart.html">Корзина</a></li>
+</ul>
+</div>
+<div class="col-6 col-lg-4">
+<h2 class="h6 mb-3">На связи</h2>
+<ul class="list-unstyled footer-links contact-list" id="footerContacts">
+<li>
+<a href="tel:+79162122532">+7 (916) 212-25-32</a>
+</li>
+<li>
+<a href="mailto:info@dualstack.ru">info@dualstack.ru</a>
+</li>
+<li class="working-hours">Пн–Пт, 10:00–19:00 МСК<br>Сб–Вс — выходные</li>
+</ul><div class="footer-socials">
+<a class="social-icon" href="https://t.me/DualStack" target="_blank" rel="noopener noreferrer" aria-label="DualStack в Telegram">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+<path d="m21.6 3.4-3.3 17c-.2 1.2-.9 1.5-1.9.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1L17.7 7c.4-.4-.1-.6-.6-.2L5.6 14 1 12.5c-1-.3-1-1 .2-1.5L19.1 4c.8-.3 1.5.2 1.3 1.3Z"/>
+</svg>
+</a>
+<span class="social-icon" role="img" aria-label="ВКонтакте"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 18c-6.6 0-10.3-4.5-10.5-12h3.3c.1 5.5 2.5 7.8 4.4 8.3V6h3.1v4.7c1.9-.2 3.8-2.3 4.5-4.7h3.1c-.5 2.4-2.3 4.5-3.7 5.3 1.4.7 3.4 2.5 4.2 6.7h-3.4c-.8-2.3-2.4-4.1-4.7-4.3V18z"/></svg></span>
+</div>
+</div>
+</div>
+<div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-3">
+<span>© 2026 DualStack. Все права защищены.</span>
+<span>Создаём. Запускаем. Развиваем.</span>
+
+</div>
+</div>
+</footer>
+<dialog class="modal shop-dialog" id="quickModal" aria-labelledby="quickTitle">
+<div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+<div class="modal-content">
+<div class="modal-header">
+<h2 class="modal-title h5" id="quickTitle">Быстрый просмотр</h2>
+<button type="button" class="btn-close" data-ui-dismiss="modal" aria-label="Закрыть">
+</button>
+</div>
+<div class="modal-body p-4" id="quickContent">
+</div>
+<div class="modal-footer">
+<a class="btn btn-outline-light" id="quickDetails" href="product.html">Все подробности</a>
+<a href="cart.html" class="btn btn-outline-light" data-open-cart>Корзина</a>
+<button class="btn btn-primary" id="quickOrder" type="button" data-add-cart>Добавить в корзину</button>
+</div>
+</div>
+</div>
+</dialog>
+<dialog class="modal shop-dialog" id="serviceAdvisor" aria-labelledby="advisorTitle">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable advisor-dialog">
+    <div class="modal-content">
+      <header class="modal-header">
+        <h2 class="modal-title h5" id="advisorTitle">Помощник выбора</h2>
+        <button class="btn-close" type="button" data-ui-dismiss="modal" aria-label="Закрыть помощник"></button>
+      </header>
+      <div class="modal-body advisor-body">
+        <form id="advisorForm">
+          <p class="advisor-step small text-body-secondary" id="advisorProgress">Шаг 1 из 2</p>
+          <fieldset id="advisorGoal">
+            <legend class="h5" id="advisorGoalTitle" tabindex="-1">Что хотите сделать?</legend>
+            <div class="advisor-options">
+              <label><input type="radio" name="goal" value="website" required><span>Запустить сайт</span></label>
+              <label><input type="radio" name="goal" value="store"><span>Открыть интернет-магазин</span></label>
+              <label><input type="radio" name="goal" value="redesign"><span>Обновить сайт</span></label>
+              <label><input type="radio" name="goal" value="search"><span>Привлечь трафик из поиска</span></label>
+              <label><input type="radio" name="goal" value="brand"><span>Обновить фирменный стиль</span></label>
+              <label><input type="radio" name="goal" value="automation"><span>Разработать веб-сервис</span></label>
+            </div>
+          </fieldset>
+          <fieldset id="advisorBudget" hidden disabled>
+            <legend class="h5" id="advisorBudgetTitle" tabindex="-1">На какой бюджет ориентируетесь?</legend>
+            <label class="form-label mt-2" for="advisorLimit" id="advisorLimitLabel">Бюджет на услугу</label>
+            <select class="form-select" id="advisorLimit" name="budget" aria-describedby="advisorBudgetHint" required>
+              <option value="">Выберите вариант</option>
+              <option value="30000">До 30 000 ₽</option>
+              <option value="50000">До 50 000 ₽</option>
+              <option value="100000">До 100 000 ₽</option>
+              <option value="150000">До 150 000 ₽</option>
+              <option value="any">Пока не определился</option>
+            </select>
+            <p class="form-text mb-0" id="advisorBudgetHint">Сравним бюджет со стартовой ценой в каталоге.</p>
+          </fieldset>
+          <div class="advisor-actions">
+            <button class="btn btn-outline-light" id="advisorBack" type="button" hidden>Назад</button>
+            <button class="btn btn-primary" id="advisorNext" type="submit">Далее</button>
+          </div>
+        </form>
+        <section id="advisorResults" aria-labelledby="advisorResultTitle" hidden>
+          <h3 class="h5" id="advisorResultTitle" tabindex="-1">Результат подбора</h3>
+          <p class="small text-body-secondary" id="advisorResultNote"></p>
+          <div class="advisor-results" id="advisorResultList"></div>
+          <p class="small mb-0" role="status" data-quick-status></p>
+          <div class="advisor-actions flex-wrap">
+            <button class="btn btn-outline-light" id="advisorEdit" type="button">Изменить ответы</button>
+            <button class="btn btn-outline-light" id="advisorReset" type="button">Начать заново</button>
+            <a class="btn btn-primary" href="cart.html" data-open-cart hidden>Перейти в корзину</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</dialog>
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+<div id="appToast" class="toast align-items-center" role="status" aria-live="polite" aria-atomic="true">
+<div class="d-flex">
+<div class="toast-body" id="toastText">
+</div>
+<button type="button" class="btn-close me-3 m-auto" data-ui-dismiss="toast" aria-label="Закрыть уведомление">
+</button>
+</div>
+</div>
+</div>
+<dialog class="modal shop-dialog" id="siteSearchModal" aria-labelledby="siteSearchTitle">
+<div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+<div class="modal-content site-search-content">
+<div class="modal-header">
+<h2 class="modal-title h5" id="siteSearchTitle">Поиск по сайту</h2>
+<button class="btn-close" type="button" data-ui-dismiss="modal" aria-label="Закрыть поиск">
+</button>
+</div>
+<div class="modal-body">
+<label class="form-label" for="siteSearchInput">Что вы ищете?</label>
+<input id="siteSearchInput" class="form-control form-control-lg" type="search" placeholder="Услуги, проекты, о компании…" autocomplete="off" maxlength="120" aria-controls="siteSearchResults" aria-describedby="siteSearchStatus">
+<p class="small text-body-secondary mt-3" id="siteSearchStatus" role="status" aria-live="polite">Введите хотя бы два символа. Поиск по страницам, услугам и проектам.</p>
+<div id="siteSearchResults" class="search-results">
+</div>
+</div>
+<div class="modal-footer justify-content-between">
+<span class="small text-body-secondary">Ctrl/Cmd + K — открыть · Esc — закрыть</span>
+<span class="badge rounded-pill text-bg-secondary">DUALSTACK</span>
+</div>
+</div>
+</div>
+</dialog>
+<button class="back-to-top" id="backToTop" type="button" hidden aria-label="Наверх" title="Наверх"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+</body>
+</html>
