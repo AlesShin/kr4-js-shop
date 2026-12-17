@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="О компании DualStack: подход к работе, направления студии, этапы создания сайта и принципы разработки.">
+<meta name="theme-color" content="#080a10" data-dark="#080a10" data-light="#f3f4f6">
+<title>О компании — DualStack</title>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg?v=2">
+<link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/custom.css">
+<link rel="stylesheet" href="css/experience.css">
+<script src="js/theme.js">
+</script>
+<link rel="stylesheet" href="css/shop.css">
+<script defer src="js/load.js"></script>
+</head>
+<body id="top" data-page="about">
+<a class="visually-hidden-focusable skip-link" href="#main">Перейти к содержимому</a>
+<header class="site-header">
+<nav class="navbar navbar-expand-xl" aria-label="Основная навигация">
+<div class="container">
+<a class="navbar-brand brand" href="index.html">
+<span class="brand-mark">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/>
+</svg>
+</span>Dual<span>Stack</span>
+<span class="brand-caption">WEB STUDIO</span>
+</a>
+<div class="navbar-tools d-flex gap-2 ms-auto me-2 order-xl-3">
+<a class="header-cart" href="cart.html" aria-label="Корзина" title="Корзина">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h2l2.2 11h10.6l2-8H7"/><circle cx="10" cy="19" r="1"/><circle cx="17" cy="19" r="1"/></svg><span data-cart-count hidden>0</span></a><button type="button" class="btn header-tool" data-ui-toggle="modal" data-ui-target="#siteSearchModal" aria-label="Поиск по сайту" title="Поиск по сайту — Ctrl/Cmd + K">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+<circle cx="10.5" cy="10.5" r="6.5"/>
+<path d="m16 16 5 5"/>
+</svg>
+</button><button type="button" class="btn header-tool" data-theme-toggle aria-label="Включить белую тему" title="Чёрная и белая темы" aria-pressed="false">
+<svg class="icon theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+<circle cx="12" cy="12" r="4"/>
+<path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+</svg>
+<svg class="icon theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+<path d="M20 14a9 9 0 0 1-10-10 9 9 0 1 0 10 10Z"/>
+</svg>
+</button>
+<button class="navbar-toggler" type="button" data-ui-toggle="collapse" data-ui-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Открыть меню">
+<span class="navbar-toggler-icon">
+</span>
+</button>
+</div>
+<div class="collapse navbar-collapse order-xl-2" id="mainNavbar">
+<ul class="navbar-nav mx-auto gap-lg-3">
+<li class="nav-item">
+<a class="nav-link "  href="index.html">Главная</a>
+</li>
+<li class="nav-item">
+<a class="nav-link "  href="catalog.html">Услуги</a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" aria-current=page href="about.html">О компании</a>
+</li>
+<li class="nav-item">
+<a class="nav-link "  href="portfolio.html">Портфолио</a>
+</li>
+<li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+</ul>
+<div class="d-flex gap-2 py-3 py-lg-0 header-actions">
+
+
+<a href="order.html" class="btn btn-primary">Обсудить проект <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M5 12h14m-6-6 6 6-6 6"/>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<nav class="container breadcrumb-wrap" aria-label="Хлебные крошки">
+<ol class="breadcrumb mb-0">
+<li class="breadcrumb-item">
+<a href="index.html">Главная</a>
+</li>
+<li class="breadcrumb-item active" aria-current="page">О компании</li>
+</ol>
+</nav>
+<section class="page-intro container about-intro">
+<div class="row g-5 align-items-center">
+<div class="col-12 col-lg-7" data-reveal>
+<p class="eyebrow">Знакомьтесь / DualStack</p>
+<h1 class="display-3 fw-semibold">Две стороны.<br>
+<span class="gradient-text">Один сильный продукт.</span>
+</h1>
+<p class="lead text-body-secondary">Дизайн, который замечают. Разработка, на которую можно положиться. Мы соединяем их в цифровые решения для вашего бизнеса.</p>
+<a class="btn btn-primary mt-2" href="catalog.html">Что мы умеем <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+<path d="M5 12h14m-6-6 6 6-6 6"/>
+</svg>
+</a>
+</div>
+<div class="col-12 col-lg-5">
+<div class="studio-art" aria-hidden="true">
+<div class="studio-orbit">
+</div>
+<div class="studio-orbit orbit-inner">
+</div>
+<div class="studio-monogram">D<span>S</span>
+</div>
+<span class="studio-art-label label-design">DESIGN / ЧУВСТВОВАТЬ</span>
+<span class="studio-art-label label-code">DEVELOP / СОЗДАВАТЬ</span>
+<span class="studio-art-bottom">WE THINK. WE MAKE.</span>
+</div>
+</div>
+</div>
+</section>
+<section class="section-pad section-tint">
+<div class="container">
+<div class="row g-5">
+<div class="col-12 col-lg-5" data-reveal>
+<p class="eyebrow">01 / Кто мы</p>
+<h2 class="display-6 fw-semibold">Не набор услуг.<br>Команда вокруг задачи.</h2>
+</div>
+<div class="col-12 col-lg-7" data-reveal>
+<p class="lead">DualStack — независимая веб-студия на стыке дизайна, технологий и коммуникаций.</p>
+<p class="text-body-secondary">Разрабатываем сайты и интерфейсы, создаём визуальный язык брендов и помогаем выстроить присутствие в поиске. Для нас проект начинается не с выбора технологии, а с понимания того, зачем он нужен людям.</p>
+<div class="studio-facts row g-3 mt-3">
+<div class="col-4">
+<strong>04</strong>
+<span>направления</span>
+</div>
+<div class="col-4">
+<strong>20</strong>
+<span>решений в каталоге</span>
+</div>
+<div class="col-4">
+<strong>01</strong>
+<span>целостный подход</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section-pad">
+<div class="container">
+<div class="row g-4 mb-4 align-items-end">
+<div class="col-12 col-lg-6">
+<p class="eyebrow">02 / Как рождается проект</p>
+<h2 class="display-6 fw-semibold">От мысли до запуска.<br>Посмотрите изнутри.</h2>
+</div>
+<div class="col-12 col-lg-6">
+<p class="text-body-secondary mb-0">Выберите этап — изменятся процесс, результат и визуальный прототип проекта.</p>
+</div>
+</div>
+<div class="workflow-layout row g-4">
+<div class="col-12 col-lg-5">
+<div class="workflow-buttons" role="tablist" aria-label="Этапы работы">
+<button type="button" class="workflow-step active" role="tab" id="stage-tab-0" aria-controls="workflowPanel" aria-selected="true" tabindex="0" data-stage="0">
+<span>01</span>
+<strong>Понимаем задачу</strong>
+<span aria-hidden="true">↗</span>
+</button>
+<button type="button" class="workflow-step " role="tab" id="stage-tab-1" aria-controls="workflowPanel" aria-selected="false" tabindex="-1" data-stage="1">
+<span>02</span>
+<strong>Находим образ</strong>
+<span aria-hidden="true">↗</span>
+</button>
+<button type="button" class="workflow-step " role="tab" id="stage-tab-2" aria-controls="workflowPanel" aria-selected="false" tabindex="-1" data-stage="2">
+<span>03</span>
+<strong>Собираем продукт</strong>
+<span aria-hidden="true">↗</span>
+</button>
+<button type="button" class="workflow-step " role="tab" id="stage-tab-3" aria-controls="workflowPanel" aria-selected="false" tabindex="-1" data-stage="3">
+<span>04</span>
+<strong>Готовим запуск</strong>
+<span aria-hidden="true">↗</span>
+</button>
+</div>
+</div>
+<div class="col-12 col-lg-7">
+<div class="workflow-panel" id="workflowPanel" role="tabpanel" aria-labelledby="stage-tab-0" tabindex="0">
+<div class="workflow-board" data-workflow-board="0" aria-hidden="true">
+<div class="workflow-browser">
+<div class="workflow-dots">● ● ●<span>project.dualstack</span>
+</div>
+<div class="workflow-canvas">
+<span class="wf-block wf-heading">
+</span>
+<span class="wf-block wf-text">
+</span>
+<span class="wf-block wf-button">
+</span>
+<span class="wf-block wf-image">
+</span>
+<div class="wf-cards">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+</div>
+</div>
+</div>
+<span class="workflow-state" id="workflowState">01 / Структура</span>
+</div>
+<div class="workflow-copy" aria-live="polite">
+<h3 class="h4" id="workflowTitle">Сначала — правильные вопросы</h3>
+<p class="text-body-secondary" id="workflowText">Разбираем аудиторию, цель и контекст. Составляем карту страниц и пользовательских сценариев.</p>
+<p class="workflow-output mb-0">
+<span>На выходе</span> <strong id="workflowOutput">Бриф, структура и план работ</strong>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section-pad section-tint">
+<div class="container">
+<p class="eyebrow">03 / Принципы студии</p>
+<div class="row g-4">
+<div class="col-12 col-md-4" data-reveal>
+<article class="principle-card">
+<span class="eyebrow">01</span>
+<h2 class="h4 mt-3">Смысл перед эффектом</h2>
+<p class="text-body-secondary mb-0">Каждое движение и визуальный акцент помогают понять интерфейс и сделать следующий шаг.</p>
+</article>
+</div>
+<div class="col-12 col-md-4" data-reveal>
+<article class="principle-card">
+<span class="eyebrow">02</span>
+<h2 class="h4 mt-3">Прозрачность вместо догадок</h2>
+<p class="text-body-secondary mb-0">Обсуждаем состав работ, показываем этапы и фиксируем договорённости до начала реализации.</p>
+</article>
+</div>
+<div class="col-12 col-md-4" data-reveal>
+<article class="principle-card">
+<span class="eyebrow">03</span>
+<h2 class="h4 mt-3">Качество в деталях</h2>
+<p class="text-body-secondary mb-0">Проверяем мобильную версию, формы, доступность и переходы. Работа не заканчивается на красивом первом экране.</p>
+</article>
+</div>
+</div>
+</div>
+</section>
+<section class="section-pad">
+<div class="container">
+<div class="row g-4 align-items-center">
+<div class="col-12 col-lg-8">
+<p class="eyebrow">Пора познакомиться ближе</p>
+<h2 class="h2">Узнайте нас через наши решения.</h2>
+<p class="text-body-secondary mb-0">В портфолио можно открыть детали концептов и сравнить исходную структуру с готовым интерфейсом.</p>
+</div>
+<div class="col-12 col-lg-4 text-lg-end">
+<a class="btn btn-primary btn-lg" href="portfolio.html">Смотреть портфолио <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+<path d="M5 12h14m-6-6 6 6-6 6"/>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="row g-4 mb-5">
+<div class="col-12 col-lg-5">
+<a class="brand mb-3 d-inline-flex" href="index.html">
+<span class="brand-mark">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/>
+</svg>
+</span>Dual<span>Stack</span>
+</a>
+<p class="text-body-secondary footer-description">Дизайн, разработка и продвижение.<br>От первой идеи до работающего продукта.</p>
+
+</div>
+<div class="col-6 col-lg-3">
+<h2 class="h6 mb-3">Навигация</h2>
+<ul class="list-unstyled footer-links">
+<li>
+<a href="index.html">Главная</a>
+</li>
+<li>
+<a href="catalog.html">Услуги</a>
+</li>
+<li>
+<a href="about.html">О компании</a>
+</li>
+<li>
+<a href="portfolio.html">Портфолио</a>
+</li>
+<li><a href="contacts.html">Контакты</a></li>
+<li><a href="cart.html">Корзина</a></li>
+</ul>
+</div>
+<div class="col-6 col-lg-4">
+<h2 class="h6 mb-3">На связи</h2>
+<ul class="list-unstyled footer-links contact-list" id="footerContacts">
+<li>
+<a href="tel:+79162122532">+7 (916) 212-25-32</a>
+</li>
+<li>
+<a href="mailto:info@dualstack.ru">info@dualstack.ru</a>
+</li>
+<li class="working-hours">Пн–Пт, 10:00–19:00 МСК<br>Сб–Вс — выходные</li>
+</ul><div class="footer-socials">
+<a class="social-icon" href="https://t.me/DualStack" target="_blank" rel="noopener noreferrer" aria-label="DualStack в Telegram">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+<path d="m21.6 3.4-3.3 17c-.2 1.2-.9 1.5-1.9.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1L17.7 7c.4-.4-.1-.6-.6-.2L5.6 14 1 12.5c-1-.3-1-1 .2-1.5L19.1 4c.8-.3 1.5.2 1.3 1.3Z"/>
+</svg>
+</a>
+<span class="social-icon" role="img" aria-label="ВКонтакте"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 18c-6.6 0-10.3-4.5-10.5-12h3.3c.1 5.5 2.5 7.8 4.4 8.3V6h3.1v4.7c1.9-.2 3.8-2.3 4.5-4.7h3.1c-.5 2.4-2.3 4.5-3.7 5.3 1.4.7 3.4 2.5 4.2 6.7h-3.4c-.8-2.3-2.4-4.1-4.7-4.3V18z"/></svg></span>
+</div>
+</div>
+</div>
+<div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-3">
+<span>© 2026 DualStack. Все права защищены.</span>
+<span>Создаём. Запускаем. Развиваем.</span>
+
+</div>
+</div>
+</footer>
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+<div id="appToast" class="toast align-items-center" role="status" aria-live="polite" aria-atomic="true">
+<div class="d-flex">
+<div class="toast-body" id="toastText">
+</div>
+<button type="button" class="btn-close me-3 m-auto" data-ui-dismiss="toast" aria-label="Закрыть уведомление">
+</button>
+</div>
+</div>
+</div>
+<dialog class="modal shop-dialog" id="siteSearchModal" aria-labelledby="siteSearchTitle">
+<div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+<div class="modal-content site-search-content">
+<div class="modal-header">
+<h2 class="modal-title h5" id="siteSearchTitle">Поиск по сайту</h2>
+<button class="btn-close" type="button" data-ui-dismiss="modal" aria-label="Закрыть поиск">
+</button>
+</div>
+<div class="modal-body">
+<label class="form-label" for="siteSearchInput">Что вы ищете?</label>
+<input id="siteSearchInput" class="form-control form-control-lg" type="search" placeholder="Услуги, проекты, о компании…" autocomplete="off" maxlength="120" aria-controls="siteSearchResults" aria-describedby="siteSearchStatus">
+<p class="small text-body-secondary mt-3" id="siteSearchStatus" role="status" aria-live="polite">Введите хотя бы два символа. Поиск по страницам, услугам и проектам.</p>
+<div id="siteSearchResults" class="search-results">
+</div>
+</div>
+<div class="modal-footer justify-content-between">
+<span class="small text-body-secondary">Ctrl/Cmd + K — открыть · Esc — закрыть</span>
+<span class="badge rounded-pill text-bg-secondary">DUALSTACK</span>
+</div>
+</div>
+</div>
+</dialog>
+<button class="back-to-top" id="backToTop" type="button" hidden aria-label="Наверх" title="Наверх"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+</body>
+</html>
